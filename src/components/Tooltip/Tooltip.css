@@ -1,6 +1,5 @@
 .Tooltip {
   position: relative;
-  display: flex;
 }
 
 .Tooltip-popup {
@@ -70,24 +69,18 @@
   margin-right: 4px;
 }
 
-.Tooltip-handle.right {
+.Tooltip-handle {
   cursor: help;
   position: relative;
-  display: inline-flex;
-  margin-left: 4px;
 }
-
-.Tooltip-handle:before {
+.Tooltip-handle:after {
   position: absolute;
   content: '';
-  /* left: -17.4px; */
-  top: 2px;
+  bottom: -1px;
+  left: 0;
   right: 0;
-  /* background-image: url('../../img/ic_info.svg'); */
-  /* border-bottom: 1px dashed; */
-  /* opacity: 0.6; */
-  /* width: 13px; */
-  /* height: 13px; */
+  border-bottom: 1px dashed;
+  opacity: 0.6;
 }
 
 .Tooltip-handle.plain:after {
