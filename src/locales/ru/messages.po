@@ -1,0 +1,731 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2022-08-06 13:30+0530\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: ru\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: src/App.js:367
+#: src/App.js:389
+msgid ", and use GMX with its built-in browser"
+msgstr ""
+
+#: src/App.js:200
+msgid "About"
+msgstr ""
+
+#: src/views/Actions/Actions.js:86
+msgid "Account"
+msgstr ""
+
+#: src/views/Actions/Actions.js:144
+msgid "Actions"
+msgstr ""
+
+#: src/views/Dashboard/AssetDropdown.js:74
+msgid "Add to Metamask"
+msgstr ""
+
+#: src/components/AddressDropdown/AddressDropdown.js:94
+msgid "Address copied to your clipboard"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:425
+msgid "After claiming you will be able to vest a maximum of {0} esGMX at a ratio of {1} {stakingToken} to 1 esGMX."
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:363
+msgid "After claiming, the esGMX tokens will be airdropped to your account on the selected network within 7 days."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:206
+#: src/views/BuyGMX/BuyGMX.js:240
+msgid "After you have ETH, set your network to <0>Arbitrum</0> then click the button below:"
+msgstr ""
+
+#: src/App.js:915
+msgid "Allowed Slippage"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:440
+msgid "Amount to claim"
+msgstr ""
+
+#: src/views/Home/Home.js:204
+msgid "An aggregate of high-quality price feeds determine when liquidations occur. This keeps positions safe from temporary wicks."
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:174
+msgid "Approve GMX"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:177
+msgid "Approving..."
+msgstr ""
+
+#: src/components/AddressDropdown/AddressDropdown.js:69
+#: src/components/ConnectWalletButton/ConnectWalletButton.js:64
+msgid "Arbitrum"
+msgstr ""
+
+#: src/components/TokenCard/TokenCard.js:64
+#: src/components/TokenCard/TokenCard.js:96
+msgid "Arbitrum APR:"
+msgstr ""
+
+#: src/views/Home/Home.js:244
+msgid "Available on your preferred network"
+msgstr ""
+
+#: src/components/AddressDropdown/AddressDropdown.js:84
+#: src/components/ConnectWalletButton/ConnectWalletButton.js:79
+#: src/views/BuyGMX/BuyGMX.js:179
+msgid "Avalanche"
+msgstr ""
+
+#: src/components/TokenCard/TokenCard.js:65
+#: src/components/TokenCard/TokenCard.js:97
+msgid "Avalanche APR:"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:125
+msgid "Avax is needed on Avalanche to purchase GMX."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:78
+#: src/views/BuyGMX/BuyGMX.js:158
+msgid "Banxa"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:183
+msgid "Begin Transfer"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:111
+#: src/views/BuyGMX/BuyGMX.js:188
+msgid "Binance"
+msgstr ""
+
+#: src/App.js:185
+msgid "Buy"
+msgstr ""
+
+#: src/views/BuyGlp/BuyGlp.js:33
+msgid "Buy / Sell GLP"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:122
+msgid "Buy / Transfer AVAX"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:43
+msgid "Buy / Transfer ETH"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:140
+msgid "Buy AVAX"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:60
+msgid "Buy ETH"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:200
+#: src/views/BuyGMX/BuyGMX.js:234
+msgid "Buy GMX"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:263
+msgid "Buy GMX Bonds"
+msgstr ""
+
+#: src/views/Buy/Buy.js:21
+msgid "Buy GMX or GLP"
+msgstr ""
+
+#: src/components/TokenCard/TokenCard.js:70
+#: src/components/TokenCard/TokenCard.js:102
+msgid "Buy on Arbitrum"
+msgstr ""
+
+#: src/components/TokenCard/TokenCard.js:73
+#: src/components/TokenCard/TokenCard.js:105
+msgid "Buy on Avalanche"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:296
+msgid "Claim"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:328
+msgid "Claim completed!"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:341
+msgid "Claim esGMX"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:327
+msgid "Claim failed."
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:326
+msgid "Claim submitted!"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:293
+msgid "Claiming..."
+msgstr ""
+
+#: src/App.js:897
+msgid "Coinbase Wallet"
+msgstr ""
+
+#: src/App.js:382
+msgid "Coinbase Wallet not detected."
+msgstr ""
+
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:95
+msgid "Complete Account Transfer"
+msgstr ""
+
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:59
+msgid "Complete Transfer"
+msgstr ""
+
+#: src/App.js:259
+msgid "Connect"
+msgstr ""
+
+#: src/App.js:259
+msgid "Connect Wallet"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:228
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:91
+msgid "Continue"
+msgstr ""
+
+#: src/components/AddressDropdown/AddressDropdown.js:101
+msgid "Copy Address"
+msgstr ""
+
+#: src/App.js:175
+msgid "Dashboard"
+msgstr ""
+
+#: src/views/Home/Home.js:150
+msgid "Decentralized<0/>Perpetual Exchange"
+msgstr ""
+
+#: src/components/AddressDropdown/AddressDropdown.js:121
+msgid "Disconnect"
+msgstr ""
+
+#: src/App.js:930
+msgid "Display PnL after fees"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:46
+msgid "ETH is needed on Arbitrum to purchase GMX."
+msgstr ""
+
+#: src/App.js:180
+msgid "Earn"
+msgstr ""
+
+#: src/App.js:195
+msgid "Ecosystem"
+msgstr ""
+
+#: src/components/SettingDropdown/SettingDropdown.js:43
+#~ msgid "English"
+#~ msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:134
+msgid "Enter Receiver Address"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:275
+msgid "Enter an amount"
+msgstr ""
+
+#: src/views/Home/Home.js:218
+msgid "Enter and exit positions with minimal spread and zero price impact. Get the optimal price without incurring additional costs."
+msgstr ""
+
+#: src/components/SettingDropdown/SettingDropdown.js:53
+#~ msgid "French"
+#~ msgstr ""
+
+#: src/components/TokenCard/TokenCard.js:93
+msgid "GLP is the liquidity provider token. Accrues 70% of the platform's generated fees."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:269
+msgid "GMX bonds can be bought on Olympus Pro with a discount and a small vesting period:"
+msgstr ""
+
+#: src/views/Home/Home.js:247
+msgid "GMX is currently live on Arbitrum and Avalanche."
+msgstr ""
+
+#: src/components/TokenCard/TokenCard.js:61
+msgid "GMX is the utility and governance token. Accrues 30% of the platform's generated fees."
+msgstr ""
+
+#: src/components/Common/SEO.js:8
+msgid "GMX | Decentralized Perpetual Exchange"
+msgstr ""
+
+#: src/App.js:170
+msgid "Home"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:108
+msgid "Hop"
+msgstr ""
+
+#: src/App.js:935
+msgid "Include PnL in leverage display"
+msgstr ""
+
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:39
+msgid "Incorrect Account"
+msgstr ""
+
+#: src/App.js:386
+msgid "Install Coinbase Wallet"
+msgstr ""
+
+#: src/App.js:364
+msgid "Install MetaMask"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:140
+msgid "Invalid Receiver"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:137
+msgid "Invalid Receiver Address"
+msgstr ""
+
+#: src/App.js:472
+msgid "Invalid slippage value"
+msgstr ""
+
+#: src/components/SettingDropdown/SettingDropdown.js:56
+msgid "Language"
+msgstr ""
+
+#: src/views/Home/Home.js:138
+msgid "Launch Exchange"
+msgstr ""
+
+#: src/views/Actions/Actions.js:98
+#: src/views/Actions/Actions.js:102
+msgid "Long"
+msgstr ""
+
+#: src/views/Actions/Actions.js:102
+msgid "Loss"
+msgstr ""
+
+#: src/components/BuyInputSection/BuyInputSection.js:50
+#: src/components/InputSection/InputSection.js:43
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:448
+msgid "MAX"
+msgstr ""
+
+#: src/App.js:482
+msgid "Max slippage precision is 0.01%"
+msgstr ""
+
+#: src/App.js:891
+msgid "MetaMask"
+msgstr ""
+
+#: src/App.js:360
+msgid "MetaMask not detected."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:101
+#: src/views/BuyGMX/BuyGMX.js:185
+msgid "Multiswap"
+msgstr ""
+
+#: src/components/AddressDropdown/AddressDropdown.js:56
+#: src/components/ConnectWalletButton/ConnectWalletButton.js:51
+msgid "Networks"
+msgstr ""
+
+#: src/views/Actions/Actions.js:90
+msgid "No PnLs found"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:271
+msgid "No esGMX to claim"
+msgstr ""
+
+#: src/views/BuyGlp/BuyGlp.js:43
+msgid "Note that there is a minimum holding time of 15 minutes after a purchase."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:273
+msgid "Olympus Pro"
+msgstr ""
+
+#: src/views/Home/Home.js:178
+msgid "Open Interest"
+msgstr ""
+
+#: src/views/Dashboard/AssetDropdown.js:34
+msgid "Open in Coingecko"
+msgstr ""
+
+#: src/views/Dashboard/AssetDropdown.js:46
+#: src/views/Dashboard/AssetDropdown.js:54
+msgid "Open in Explorer"
+msgstr ""
+
+#: src/views/Home/Home.js:232
+msgid "Open positions through a simple swap interface. Conveniently swap from any supported asset into the position of your choice."
+msgstr ""
+
+#: src/views/Actions/Actions.js:131
+msgid "Orders"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:234
+msgid "Please only use this for full account transfers."
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:346
+msgid "Please switch your network to Arbitrum."
+msgstr ""
+
+#: src/views/Actions/Actions.js:89
+msgid "PnL"
+msgstr ""
+
+#: src/views/Actions/Actions.js:112
+msgid "Positions"
+msgstr ""
+
+#: src/views/Actions/Actions.js:98
+msgid "Profit"
+msgstr ""
+
+#: src/views/BuyGlp/BuyGlp.js:35
+msgid "Purchase <0>GLP tokens</0> to earn {nativeTokenSymbol} fees from swaps and leverages trading."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:220
+#: src/views/BuyGMX/BuyGMX.js:254
+msgid "Purchase GMX"
+msgstr ""
+
+#: src/components/TokenCard/TokenCard.js:82
+#: src/components/TokenCard/TokenCard.js:114
+msgid "Read more"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:251
+msgid "Receiver Address"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:269
+msgid "Receiver has not staked GLP tokens before"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:268
+msgid "Receiver has not staked GMX tokens before"
+msgstr ""
+
+#: src/views/Home/Home.js:200
+msgid "Reduce Liquidation Risks"
+msgstr ""
+
+#: src/App.js:190
+msgid "Referrals"
+msgstr ""
+
+#: src/App.js:947
+msgid "Save"
+msgstr ""
+
+#: src/views/Home/Home.js:214
+msgid "Save on Costs"
+msgstr ""
+
+#: src/components/SettingDropdown/SettingDropdown.js:73
+msgid "Select Language"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:279
+msgid "Select an option"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:361
+msgid "Select your vesting option below then click \"Claim\"."
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:143
+msgid "Self-transfer not supported"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:266
+msgid "Sender has withdrawn all tokens from GLP Vesting Vault"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:263
+msgid "Sender has withdrawn all tokens from GMX Vesting Vault"
+msgstr ""
+
+#: src/App.js:207
+msgid "Settings"
+msgstr ""
+
+#: src/views/Actions/Actions.js:98
+#: src/views/Actions/Actions.js:102
+msgid "Short"
+msgstr ""
+
+#: src/views/Home/Home.js:228
+msgid "Simple Swaps"
+msgstr ""
+
+#: src/App.js:476
+msgid "Slippage should be less than 5%"
+msgstr ""
+
+#: src/components/SettingDropdown/SettingDropdown.js:48
+#~ msgid "Spanish"
+#~ msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:98
+#: src/views/BuyGMX/BuyGMX.js:182
+msgid "Synapse"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:356
+msgid "The address of the esGMX (IOU) token is {esGmxIouAddress}."
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:357
+msgid "The esGMX (IOU) token is transferrable. You can add the token to your wallet and send it to another address to claim if you'd like."
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:365
+msgid "The esGMX tokens can be staked or vested at any time."
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:236
+msgid "This will transfer all your GMX, esGMX, GLP and Multiplier Points to your new account."
+msgstr ""
+
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:98
+msgid "To complete the transfer, you must switch your connected account to {receiver}."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:127
+msgid "To purchase GMX on <0>Arbitrum</0>, please change your network."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:48
+msgid "To purchase GMX on <0>Avalanche</0>, please change your network."
+msgstr ""
+
+#: src/views/Home/Home.js:169
+msgid "Total Trading Volume"
+msgstr ""
+
+#: src/views/Home/Home.js:187
+msgid "Total Users"
+msgstr ""
+
+#: src/App.js:249
+#: src/App.js:274
+msgid "Trade"
+msgstr ""
+
+#: src/views/Home/Home.js:157
+msgid "Trade BTC, ETH, AVAX and other top cryptocurrencies with up to 30x leverage directly from your wallet"
+msgstr ""
+
+#: src/components/SettingDropdown/SettingDropdown.js:43
+msgid "Trade settings"
+msgstr ""
+
+#: src/components/Common/SEO.js:9
+msgid "Trade spot or perpetual BTC, ETH, AVAX and other top cryptocurrencies with up to 30x leverage directly from your wallet on Arbitrum and Avalanche."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:165
+msgid "Transfer AVAX"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:232
+msgid "Transfer Account"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:85
+msgid "Transfer ETH"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:150
+msgid "Transfer already initiated"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:203
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:69
+msgid "Transfer failed."
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:202
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:68
+msgid "Transfer submitted!"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:180
+msgid "Transferring"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:240
+msgid "Transfers are one-way, you will not be able to transfer staked tokens back to the sending account."
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:238
+msgid "Transfers are only supported if the receiving account has not staked GMX or GLP tokens before."
+msgstr ""
+
+#: src/views/Home/Home.js:280
+msgid "Two tokens create our ecosystem"
+msgstr ""
+
+#: src/App.js:564
+msgid "Txn failed."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:172
+msgid "Using the Avalanche or Synapse bridges, you can also transfer any other supported cryptocurrency, and receive free AVAX to pay for the network's fees."
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:396
+msgid "Vest with GLP on Arbitrum"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:412
+msgid "Vest with GLP on Avalanche"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:388
+msgid "Vest with GMX on Arbitrum"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:404
+msgid "Vest with GMX on Avalanche"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:131
+msgid "Vested GLP not withdrawn"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:128
+msgid "Vested GMX not withdrawn"
+msgstr ""
+
+#: src/App.js:566
+#: src/App.js:578
+msgid "View"
+msgstr ""
+
+#: src/views/BuyGlp/BuyGlp.js:45
+msgid "View <0>staking</0> page."
+msgstr ""
+
+#: src/components/AddressDropdown/AddressDropdown.js:111
+msgid "View in Explorer"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:125
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:36
+msgid "Wallet is not connected"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:267
+msgid "Wallet not connected"
+msgstr ""
+
+#: src/App.js:903
+msgid "WalletConnect"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:145
+msgid "You can buy AVAX directly on <0>Avalanche</0> using Banxa:"
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:65
+msgid "You can buy ETH directly on <0>Arbitrum</0> using Banxa:"
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:369
+msgid "You can check your claim history <0>here</0>."
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:419
+msgid "You can currently vest a maximum of {0} esGMX tokens at a ratio of {1} {stakingToken} to 1 esGMX."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:170
+msgid "You can transfer AVAX to Avalanche using any of the below options."
+msgstr ""
+
+#: src/views/BuyGMX/BuyGMX.js:90
+msgid "You can transfer ETH from other networks to Arbitrum using any of the below options:"
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:244
+msgid "You have a <0>pending transfer</0> to {pendingReceiver}."
+msgstr ""
+
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:119
+msgid "You have a pending transfer from {sender}."
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:353
+msgid "You have {0} esGMX (IOU) tokens."
+msgstr ""
+
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:101
+msgid "You will need to be on this page to accept the transfer, <0>click here</0> to copy the link to this page if needed."
+msgstr ""
+
+#: src/views/ClaimEsGmx/ClaimEsGmx.js:367
+msgid "Your esGMX (IOU) balance will decrease by your claim amount after claiming, this is expected behaviour."
+msgstr ""
+
+#: src/views/CompleteAccountTransfer/CompleteAccountTransfer.js:87
+msgid "Your transfer has been completed."
+msgstr ""
+
+#: src/views/BeginAccountTransfer/BeginAccountTransfer.js:224
+msgid "Your transfer has been initiated."
+msgstr ""
+
+#: src/App.js:369
+#: src/App.js:391
+msgid "to start using GMX"
+msgstr ""
+
+#: src/components/SettingDropdown/SettingDropdown.js:92
+msgid "{0}"
+msgstr ""
